@@ -1,8 +1,5 @@
-Video_data/
-outputs/
-*.mp4
-*.avi
-*.mov
-*.zip
-graph_line_data_*.csv
-csv_plots/
+﻿.venv/
+__pycache__/
+*.pyc
+build/
+dist/
